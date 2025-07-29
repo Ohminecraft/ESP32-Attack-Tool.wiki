@@ -5,7 +5,7 @@
   * [Using PlatformIO](Building-From-Source#vs-code)
 
 * 🧪 [Applications](Applications)
-  * 📶 [Wi-Fi](Wi-Fi)
+  * 📶 [WiFi](WiFi)
     * [General](General)
        * [Scan Access Points](Scan-Access-Points)
        * [Select Access Point](Select-Access-Point)
