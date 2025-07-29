@@ -2,7 +2,7 @@
 * [About](About)
 
 * 🏗️ [Building From Source](Building-From-Source)
-  * [Using PlatformIO](Using-PlatformIO)
+  * [Using PlatformIO](Building-From-Source#VS-Code)
 
 * 🧪 [Applications](Applications)
   * 📶 [Wi-Fi](Wi-Fi)
