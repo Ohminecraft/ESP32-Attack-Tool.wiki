@@ -46,4 +46,6 @@
        * [Video TX](NRF-Jammer-Video-Transmitter)
        * [Usb WLess](NRF-Jammer-Usb-Wireless)
        * [Full Channel](NRF-Jammer-Full)
+  * 💤 [DeepSleep](Deep-Sleep)
+  * 🔄 [Reboot](Reboot)
 * [License](License)
