@@ -63,7 +63,7 @@
        * [Drone](Drone)
        * [Full Channel](NRF-Jammer-Full)
   * 🔦 [IR](IR)
-    *[Tv-B-Gone](Tv-B-Gone)
+    * [Tv-B-Gone](Tv-B-Gone)
   * 💤 [DeepSleep](Deep-Sleep)
   * 🔄 [Reboot](Reboot)
 * [License](License)
